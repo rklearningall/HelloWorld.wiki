@@ -587,7 +587,7 @@
 #     while num:
 #         total_sum += num%10
 #        num //=10
-#        print("step %dsum : %d" % (step, total_sum))
+#        print("step %d sum : %d" % (step, total_sum))
 #        num = total_sum
 #        total_sum = 0
 #        step +=1
